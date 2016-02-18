@@ -1,1 +1,1 @@
-Welcome to the ysprite wiki!
+**Welcome to use `ysprite`!**
