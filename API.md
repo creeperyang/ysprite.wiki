@@ -1,6 +1,6 @@
-## API Doc
+# API Doc
 
-### 1. `generateSprite(sourceList, options)`
+## 1. `generateSprite(sourceList, options)`
 
 Desc: generate sprite from image path list or a dir.
 
@@ -20,7 +20,7 @@ Desc: generate sprite from image path list or a dir.
 @return {Object}                              promise
 ```
 
-### 2. `generateStyle(infoList, options)`
+## 2. `generateStyle(infoList, options)`
 
 Desc: generate style from info list (every item contains width, height, image path ...).
 
