@@ -1,5 +1,10 @@
-**Welcome to use `ysprite`.**
+Welcome.
 
 <br/>
 
-![usage](https://cloud.githubusercontent.com/assets/8046480/13146118/2b79cffc-d68f-11e5-9f01-aab511aedc90.gif)
+**Features:**
+
+1. Support both command line and node module.
+2. Generate sprite and corresponding style automatically.
+3. Support retina, support compact sprite.
+4. Write in `ES2015`.
